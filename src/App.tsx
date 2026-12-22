@@ -13,9 +13,7 @@ const FOTOS = [
   '/assets/peniscola/peniscola-003.jpg',
   '/assets/peniscola/peniscola-004.jpg',
   '/assets/peniscola/peniscola-005.jpg',
-  '/assets/peniscola/peniscola-006.jpg',
-  '/assets/peniscola/peniscola-007.jpg',
-  '/assets/peniscola/peniscola-008.jpg'
+  '/assets/peniscola/peniscola-006.jpg'
 ]
 
 export default function App() {
