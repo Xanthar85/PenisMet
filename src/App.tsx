@@ -8,12 +8,15 @@ const TABS = ['inicio', 'prevision', 'playas'] as const
 type Tab = (typeof TABS)[number]
 
 const FOTOS = [
-  '/assets/peniscola/peniscola-001.jpg',
-  '/assets/peniscola/peniscola-002.jpg',
-  '/assets/peniscola/peniscola-003.jpg',
-  '/assets/peniscola/peniscola-004.jpg',
-  '/assets/peniscola/peniscola-005.jpg',
-  '/assets/peniscola/peniscola-006.jpg'
+  '/assets/peniscola/1.jpg',
+  '/assets/peniscola/2.jpg',
+  '/assets/peniscola/3.jpg',
+  '/assets/peniscola/BARCO_PENISCOLA-02.jpg',
+  '/assets/peniscola/BARCO_PENISCOLA-04.jpg',
+  '/assets/peniscola/Casco_Historico_7H9A9526.jpg',
+  '/assets/peniscola/Peniscola_casco_antiguo_7H9A7540_20180222.jpg',
+  '/assets/peniscola/Peniscola_desde_playa_Norte_-_Noche7H9A7695_20180222.jpg',
+  '/assets/peniscola/Vista_desde_el_Castillo_7H9A9264.jpg'
 ]
 
 export default function App() {
