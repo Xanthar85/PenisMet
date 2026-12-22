@@ -1,7 +1,7 @@
 {
-  "name": "MeteoCàlig",
-  "short_name": "MeteoCàlig",
-  "description": "App meteorológica local para Càlig.",
+  "name": "PenisMet",
+  "short_name": "PenisMet",
+  "description": "App meteorológica local para Peníscola.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
