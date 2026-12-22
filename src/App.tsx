@@ -120,6 +120,9 @@ export default function App() {
   }
 
   return (
+    <>
+      <Analytics />
+
     <div className="app-container" style={{ backgroundImage: `url(${fotoActual})` }}>
       <Analytics />
       <div className="content">
