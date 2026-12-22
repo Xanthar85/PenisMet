@@ -49,9 +49,9 @@ export default function Prevision() {
     setError(null)
     
     const fetchData = async (modeloAUsar: string): Promise<DatosOpenMeteo> => {
-      const urlPrincipal = `https://api.open-meteo.com/v1/forecast?latitude=40.4716&longitude=0.4764&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,weather_code,wind_speed_10m_max,relative_humidity_2m_max&hourly=temperature_2m,precipitation,weather_code,wind_speed_10m,wind_gusts_10m,relative_humidity_2m&timezone=Europe%2FMadrid&models=${modeloAUsar}&forecast_days=7`
-      const urlUv = `https://api.open-meteo.com/v1/forecast?latitude=40.4716&longitude=0.4764&daily=uv_index_max&timezone=Europe%2FMadrid&models=gfs_seamless&forecast_days=7`
-      const urlUvHorario = `https://api.open-meteo.com/v1/forecast?latitude=40.4716&longitude=0.4764&hourly=uv_index&timezone=Europe%2FMadrid&models=gfs_seamless&forecast_days=7`
+      const urlPrincipal = `https://api.open-meteo.com/v1/forecast?latitude=40.3574&longitude=0.40692&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,weather_code,wind_speed_10m_max,relative_humidity_2m_max&hourly=temperature_2m,precipitation,weather_code,wind_speed_10m,wind_gusts_10m,relative_humidity_2m&timezone=Europe%2FMadrid&models=${modeloAUsar}&forecast_days=7`
+      const urlUv = `https://api.open-meteo.com/v1/forecast?latitude=40.3574&longitude=0.40692&daily=uv_index_max&timezone=Europe%2FMadrid&models=gfs_seamless&forecast_days=7`
+      const urlUvHorario = `https://api.open-meteo.com/v1/forecast?latitude=40.3574&longitude=0.40692&hourly=uv_index&timezone=Europe%2FMadrid&models=gfs_seamless&forecast_days=7`
 
       const [resPrincipal, resUv, resUvHorario] = await Promise.all([
         fetch(urlPrincipal),

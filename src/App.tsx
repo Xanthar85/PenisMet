@@ -2,8 +2,9 @@ import { useState, useEffect, useRef } from 'react'
 import { Analytics } from "@vercel/analytics/react";
 import Inicio from './screens/Inicio'
 import Prevision from './screens/Prevision'
+import Playas from './screens/Playas'
 
-const TABS = ['inicio', 'prevision'] as const
+const TABS = ['inicio', 'prevision', 'playas'] as const
 type Tab = (typeof TABS)[number]
 
 const FOTOS = [
@@ -20,7 +21,7 @@ const FOTOS = [
 export default function App() {
   const [tab, setTab] = useState<Tab>(() => {
     const guardado = localStorage.getItem('PenisMet_tab')
-    if (guardado === 'inicio' || guardado === 'prevision') {
+    if (guardado === 'inicio' || guardado === 'prevision' || guardado === 'playas') {
       return guardado
     }
     return 'inicio'
@@ -120,9 +121,6 @@ export default function App() {
   }
 
   return (
-    <>
-      <Analytics />
-
     <div className="app-container" style={{ backgroundImage: `url(${fotoActual})` }}>
       <Analytics />
       <div className="content">
@@ -273,6 +271,9 @@ export default function App() {
           <div className="tab-slide">
             <Prevision />
           </div>
+          <div className="tab-slide">
+            <Playas />
+          </div>
         </div>
 
         <p className="aviso-no-oficial">
@@ -286,6 +287,9 @@ export default function App() {
         </button>
         <button className={tab === 'prevision' ? 'active' : ''} onClick={() => irAPestana('prevision')}>
           Previsión
+        </button>
+        <button className={tab === 'playas' ? 'active' : ''} onClick={() => irAPestana('playas')}>
+          Playas
         </button>
       </nav>
     </div>

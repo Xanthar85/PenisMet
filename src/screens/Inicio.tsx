@@ -93,7 +93,7 @@ export default function Inicio() {
       .then((data: EstadoAvisos) => setAvisos(data))
       .catch(() => setAvisos({ tipo: 'ERROR', actualizado: new Date().toISOString(), detalle: 'No se pudo consultar AEMET.' }))
 
-    const url = 'https://api.open-meteo.com/v1/forecast?latitude=40.4716&longitude=0.4764&hourly=temperature_2m,precipitation,weather_code,wind_speed_10m,wind_gusts_10m,relative_humidity_2m,uv_index&timezone=Europe%2FMadrid&forecast_days=3'
+    const url = 'https://api.open-meteo.com/v1/forecast?latitude=40.3574&longitude=0.40692&hourly=temperature_2m,precipitation,weather_code,wind_speed_10m,wind_gusts_10m,relative_humidity_2m,uv_index&timezone=Europe%2FMadrid&forecast_days=3'
 
     const tiempoPromise = fetch(url)
       .then((res) => {
@@ -286,23 +286,6 @@ export default function Inicio() {
       <p style={{ fontSize: '0.72rem', opacity: 0.65, textAlign: 'center', marginTop: '8px', lineHeight: 1.4 }}>
         Actualizado: {datos.actualizado} · Fuente: AVAMET (Vinaròs) · Open-Meteo · AEMET
       </p>
-    
-      {/* Selector de Playas de Peñíscola */}
-      <div className="bg-white/10 backdrop-blur-md rounded-xl p-4 mb-4 text-white">
-        <h3 className="text-lg font-semibold mb-2">🏖️ Playas y Calas de Peníscola</h3>
-        <select className="w-full bg-black/40 text-white border border-white/20 rounded-lg p-2">
-          <option value="Platja Nord">Platja Nord</option>
-          <option value="Platja de la Sud">Platja de la Sud</option>
-          <option value="Platja de Santa Llúcia">Platja de Santa Llúcia</option>
-          <option value="Platja del Pebret">Platja del Pebret</option>
-          <option value="Platja de Basseta">Platja de Basseta</option>
-          <option value="Platja de les Viudes">Platja de les Viudes</option>
-          <option value="Platja de Irta">Platja de Irta</option>
-          <option value="Cala Argilaga">Cala Argilaga</option>
-          <option value="Cala Mundina">Cala Mundina</option>
-          <option value="Cala del Moro">Cala del Moro</option>
-        </select>
-      </div>
-</div>
+    </div>
   )
 }
