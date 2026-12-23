@@ -22,12 +22,12 @@ type Playa = {
 }
 
 const PLAYAS: Playa[] = [
-  { id: 'forti', nombre: 'Playa del Fortí', descripcion: 'Amplia playa urbana de arena fina situada al norte del castillo, con gran paseo marítimo y todos los servicios.', lat: 40.3620, lon: 0.4110 },
-  { id: 'fora-del-forat', nombre: 'Playa Fora del Forat', descripcion: 'Playa de arena fina y aguas tranquilas protegida por espigones, muy frecuentada por familias.', lat: 40.3550, lon: 0.4050 },
-  { id: 'les-salines', nombre: 'Playa Les Salines', descripcion: 'Playa semiurbana abierta y tranquila situada hacia el sur, junto a la zona marismeña.', lat: 40.3380, lon: 0.4180 },
-  { id: 'saldonar', nombre: 'Playa del Saldonar', descripcion: 'Acogedora playa de arena fina y aguas transparentes con zonas de rocas.', lat: 40.3470, lon: 0.4120 },
-  { id: 'triador', nombre: 'Playa del Triador', descripcion: 'Playa natural de cantos rodados y arena, en entorno tranquilo y residencial.', lat: 40.3300, lon: 0.4220 },
-  { id: 'puntal', nombre: 'Playa del Puntal', descripcion: 'Larga playa virgen de arena fina y dunas situada al sur del término municipal.', lat: 40.3150, lon: 0.4280 },
+  { id: 'norte', nombre: 'Playa Norte', descripcion: 'La playa más emblemática de Peñíscola, situada junto al casco antiguo y el castillo del Papa Luna, con arena fina y excelentes servicios.', lat: 40.3640, lon: 0.4080 },
+  { id: 'sur', nombre: 'Playa Sur', descripcion: 'Acogedora playa de arena fina situada junto al puerto pesquero y las murallas medievales, de aguas tranquilas y familiares.', lat: 40.3580, lon: 0.4030 },
+  { id: 'cantal-grosso', nombre: 'Cala del Cantal Grosso', descripcion: 'Tranquila cala de cantos rodados y aguas transparentes situada en la zona residencial norte.', lat: 40.3820, lon: 0.4180 },
+  { id: 'ivars', nombre: "Cala d'Ivars", descripcion: 'Cala virgen y natural de rocas y cantos rodados en un entorno de gran valor paisajístico.', lat: 40.3900, lon: 0.4240 },
+  { id: 'basseta', nombre: 'Cala Basseta', descripcion: 'Cala semicircular de cantos rodados ideal para el buceo de superficie y la tranquilidad.', lat: 40.3980, lon: 0.4300 },
+  { id: 'irta', nombre: "Calas de Irta", descripcion: 'Conjunto de calas vírgenes protegidas situadas en el Parque Natural de la Serra d\'Irta al sur de Peñíscola.', lat: 40.3150, lon: 0.3850 },
 ]
 
 type DatosMarinos = {
